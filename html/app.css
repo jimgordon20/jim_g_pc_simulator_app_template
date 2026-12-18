@@ -1,0 +1,9 @@
+.my-app {
+  padding: 1.5rem;
+}
+
+.my-app .count {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent);
+}
